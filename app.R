@@ -730,8 +730,15 @@ ui_admin <- tabPanel(
 # 9. UI Principal
 # ==============================
 ui <- fluidPage(
-  theme = shinytheme("flatly"),
-  
+  theme = bslib::bs_theme(
+    version = 5,
+    bootswatch = "flatly",
+    primary = "#8054A2",
+    secondary = "#F77333",
+    success = "#69C7BE",
+    bg = "#F5F3F4",
+    fg = "#333333"
+  ),
   # ------------------ CSS Customizado ------------------
   tags$head(
     
@@ -816,7 +823,61 @@ ui <- fluidPage(
       @media (max-width: 768px) {
         .value-box { flex: 1 1 calc(18% - 20px); }
       }
+/* =====================================================
+   LAYOUT MODERNO — PADRÃO CICLO 4
+   ===================================================== */
 
+body {
+  background: #F5F3F4 !important;
+}
+
+/* Painéis */
+.painel {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 5px rgba(0,0,0,.05);
+}
+
+/* Subtítulos */
+.subtitulo {
+  color: #8054A2;
+  font-weight: 700;
+}
+
+/* KPIs */
+.kpi {
+  background: white;
+  border-radius: 10px;
+  padding: 18px;
+  border-left: 5px solid #8054A2;
+  box-shadow: 0 1px 5px rgba(0,0,0,.07);
+  min-height: 105px;
+}
+
+.kpi h3 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #8054A2;
+}
+
+.kpi p {
+  margin: 5px 0 0 0;
+  color: #666;
+}
+
+/* Botões */
+.btn-primary {
+  background: #8054A2;
+  border-color: #8054A2;
+}
+
+.btn-primary:hover {
+  background: #684184;
+  border-color: #684184;
+}
       @media (max-width: 380px) {
         .value-box { flex: 1 1 100%; }
       }
