@@ -562,6 +562,7 @@ Geral_Poupanca <- Geral_Poupanca%>% rename(
   Nome_Grupo = Nome_do_Grupo.Nome_do_Grupo
 )
 
+# write_xlsx(Geral_Poupanca, "Geral_Poupanca_2026_C3.xlsx")
 # 
 # # ######################### Sessões de Agricultura #################################
 # # 
